@@ -48,6 +48,7 @@ img{
 .five:hover{
     transform:translateY(-20px);
     transition: 1s;
+    
 }
 .six{
     background-color: dodgerblue;
